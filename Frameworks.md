@@ -6,6 +6,7 @@ Want to add your framework to the list? Please make sure it meets our ragtag [li
 
 ## Full-Stack Frameworks
 
+* [Aura](http://auraphp.github.com)
 * [CakePHP](http://cakephp.org/)
 * [CodeIgniter](http://codeigniter.com/)
 * [FuelPHP](http://fuelphp.com/)
