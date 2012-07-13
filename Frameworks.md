@@ -1,8 +1,8 @@
 # PHP Frameworks
 
-This page is to act as a resource listing current, actively maintained PHP frameworks. If you were looking for more general information about the different types of framework available in PHP then you should look at: [PHP The Right Way: Frameworks][phptrw_fw].
+This page is a resource listing current, actively maintained PHP frameworks. If you are looking for more general information about the different types of PHP frameworks available, then you should look at [PHP The Right Way: Frameworks][phptrw_fw].
 
-Want to add your framework to the list? Please make sure it meets our ragtag [list of requirements](#requirements) first.
+Do you want to add your framework to this list? Please make sure it meets our ragtag [list of requirements](#requirements) first.
 
 ## Full-Stack Frameworks
 
@@ -25,7 +25,7 @@ Want to add your framework to the list? Please make sure it meets our ragtag [li
 * [Silex](http://silex.sensiolabs.org/)
 * [Slim](http://www.slimframework.com/)
 
-You can see a more complete list - including more history entries - on the two sites below:
+You can see a more complete list - including more historical entries - on the two websites below:
 
 * [phpframeworks.com](http://www.phpframeworks.com/)
 * [Wikipedia - PHP Frameworks](https://en.wikipedia.org/wiki/Comparison_of_web_application_frameworks#PHP_2)
@@ -35,13 +35,13 @@ You can see a more complete list - including more history entries - on the two s
 * The framework must be considered "active"
 * The framework must have a stable version released
 * The latest stable version must be within the last 18 months
-* The framework needs to be within the last three stable versions of PHP (i.e: now 5.4 is stable, no 5.1 frameworks are allowed)
-* The framework needs 500 people watching it on GitHub or BitBucket
+* The framework needs to be within the last three stable versions of PHP (i.e., now 5.4 is stable, no 5.1 frameworks are allowed)
+* The framework needs 500 or more people watching it on GitHub or BitBucket
 * The framework must have a website, with documentation
 
 An optional rule is that any framework part of the [PHP-FIG][fig] will automatically be put onto the list. 
 
-We will be policing this list now and then to make sure new listings meet the requirements, and to make sure projects have not expired. If a project gets marked as inactive then we're going to remove it. 
+We will police this list now and then to make sure new listings meet the requirements, and to make sure projects have not expired. If a project gets marked as inactive then we'll remove it. 
 
 [phptrw_fw]: http://www.phptherightway.com/#frameworks
 [fig]: http://php-fig.org/
