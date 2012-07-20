@@ -32,7 +32,7 @@ You can see a more complete list - including more historical entries - on the tw
 * [phpframeworks.com](http://www.phpframeworks.com/)
 * [Wikipedia - PHP Frameworks](https://en.wikipedia.org/wiki/Comparison_of_web_application_frameworks#PHP_2)
 
-## Requirements
+<h2 id="wiki-requirements">Requirements</h2>
 
 * The framework must be considered "active"
 * The framework must have a stable version released
