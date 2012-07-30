@@ -15,6 +15,7 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 * [Laravel](http://laravel.com/)
 * [Lithium](http://lithify.me/)
 * [Symfony](http://symfony.com/)
+* [Silverstripe] (http://silverstripe.org)
 * [Yii](http://www.yiiframework.com/)
 * [Zend Framework](http://framework.zend.com/)
 
