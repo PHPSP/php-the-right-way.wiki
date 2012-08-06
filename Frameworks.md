@@ -22,6 +22,7 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 
 ## Micro Frameworks
 
+* [Bullet](http://bulletphp.com/)
 * [Fat-Free](http://bcosca.github.com/fatfree/)
 * [Limonade](http://limonade-php.github.com/)
 * [MicroMVC](http://micromvc.com/)
