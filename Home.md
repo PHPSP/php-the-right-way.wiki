@@ -1,1 +1,1 @@
-Welcome to the php-the-right-way wiki!
+Bem-vindo(a) à Wiki do _PHP: Do Jeito Certo_!
