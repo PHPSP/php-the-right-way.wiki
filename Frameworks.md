@@ -1,10 +1,11 @@
 # PHP Frameworks
 
-This page is a resource listing current, actively maintained PHP frameworks. If you are looking for more general information about the different types of PHP frameworks available, then you should look at [PHP The Right Way: Frameworks][phptrw_fw].
+Essa página é uma lista atualizada dos frameworks de PHP mantidos atualmente. Se você está buscando por informações gerais sobre os diferentes tupos de frameworks PHP disponíveis, então deve olhar [PHP The Right Way: Frameworks][phptrw_fw].
 
-Frameworks will be listed as "Legacy" when they are outside the range of the three most recent stable PHP versions, currently PHP 5.5 to PHP 7.0.
+Os Frameworks serão listados como "Legado" quando não sua última versão está fora do range das últimas versões estáveis do PHP, atualmente do PHP 5.5 até PHP 7.0 .
 
-Do you want to add your framework to this list? Please make sure it meets our ragtag [list of requirements](#requirements) first.
+Deseja adicionar o seu framework a essa lista? Por favor, primeiro verifique se está de acordo com nossa [lista de requerimentos](#requirements).
+
 
 ## Full-Stack Frameworks
 
@@ -28,7 +29,7 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 * [Yii](http://www.yiiframework.com/)
 * [Zend Framework](http://framework.zend.com/)
 
-### Legacy
+### Legados
 
 * [Kohana](http://kohanaframework.org/)
 
@@ -45,22 +46,22 @@ Do you want to add your framework to this list? Please make sure it meets our ra
 * [Slim](http://www.slimframework.com/)
 * [Medoo](http://medoo.in/)
 
-You can see a more complete list - including more historical entries - on the two websites below:
+Você pode ver uma lista completa - incluindo suas atualizações - em um dos sites abaixo:
 
 * [Wikipedia - PHP Frameworks](https://en.wikipedia.org/wiki/Comparison_of_web_application_frameworks#PHP_2)
 
-<h2 id="wiki-requirements">Requirements</h2>
+<h2 id="wiki-requirements">Requerimentos</h2>
 
-* The framework must be considered "active"
-* The framework must have a stable version released
-* The latest stable version must be within the last 18 months
-* The framework needs to be within the last three stable versions of PHP (i.e., now 7.0 is stable, no 5.4 frameworks are allowed)
-* The framework needs 500 or more people watching it on GitHub or BitBucket
-* The framework must have a website, with documentation
+* O framework deve ser considerado "ativo"
+* O framework tem que ter uma versão estável lançada
+* A última versão estável tem que ter menos de 18 meses
+* O framework precisa estar dentro das últimas três versões de PHP (i.e., 7.0 está estável, frameworks 5.4 não são permitidos)
+* O framework precisa de 500 pessoas ou mais acompanhando no GitHub ou BitBucket
+* O framework deve ter um site, com documentação
 
-An optional rule is that any framework part of the [PHP-FIG][fig] will automatically be put onto the list. 
+Uma regra opcional é que qualquer parte do framework do [PHP-FIG] [fig] será automaticamente colocada na lista.
 
-We will police this list now and then to make sure new listings meet the requirements, and to make sure projects have not expired. If a project gets marked as inactive then we'll remove it. 
+Vamos policiar essa lista de vez em quando para garantir que as novas listas atendam aos requisitos e para garantir que os projetos não tenham expirado. Se um projeto for marcado como inativo, será removido.
 
 [phptrw_fw]: http://www.phptherightway.com/#frameworks
 [fig]: http://php-fig.org/
