@@ -1,6 +1,6 @@
 # PHP Frameworks
 
-This page is a resource listing current, actively maintained PHP frameworks. If you are looking for more general information about the different types of PHP frameworks available, then you should look at [PHP The Right Way: Frameworks][phptrw_fw].
+Essa página é uma lista atualizada dos frameworks de PHP mantidos atualmente. Se você está buscando por informações gerais sobre os diferentes tupos de frameworks PHP disponíveis, então deve olhar [PHP The Right Way: Frameworks][phptrw_fw].
 
 Frameworks will be listed as "Legacy" when they are outside the range of the three most recent stable PHP versions, currently PHP 5.5 to PHP 7.0.
 
